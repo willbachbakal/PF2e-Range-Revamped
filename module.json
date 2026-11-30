@@ -39,7 +39,7 @@
           "combination": {
             "label": "Combination",
             "description": "Combination weapons combine the functionality of melee weapons and ranged weapons in unique or unusual ways. A combination weapon has a ranged form or usage and a melee weapon form or usage. Combination weapons automatically switch forms each time you Strike, and doing so automatically reloads its ranged form, though you can also switch forms with an Interact action. Since a combination weapon is one weapon with two usages, both usages share any fundamental runes. You can put a property rune on a combination weapon as long as it's appropriate for either of the two usages, but if only one of the usages meets the property rune's requirements, the effects of the property rune only apply for that usage."
-          }
+          },
           "kickback": {
             "label": "Kickback",
             "description": "This weapon’s stopping power is difficult to stabilize. Your ranged Strikes with this weapon deal additional damage equal to its number of damage dice (including the additional damage dice dealt on a critical hit), but you also gain a circumstance penalty to your ranged attack rolls with the weapon equal to its number of damage dice. You negate this penalty if your Strength modifier is equal to or greater than the weapon’s number of damage dice, or if you attach the weapon to a deployed bipod, tripod, or other stabilizer appropriate for it."
