@@ -18,13 +18,23 @@
           }
         },
         "featTraits": {
-          "capacity": {
-            "label": "Capacity",
-            "description": "This weapon has multiple barrels or other mechanisms that allow it to fire several times before reloading. The capacity trait always includes a value. You can fire the weapon a number of times equal to this value before needing to reload. When you Interact to reload a capacity weapon, you reload all of its barrels or mechanisms, allowing you to fire it multiple times without reloading once more."
-          },
           "evasive": {
             "label": "Evasive",
             "description": "Evasive abilities are so sudden that they do not trigger reactions. Some abilities can be evasive to one or more creatures and not others, in which case they are evasive to those creatures."
+          },
+          "salvo": {
+            "label": "Salvo",
+            "description": "A salvo ability involves multiple attacks made against a single target in quick succession. When using a salvo ability, combine the damage of every hit against the same target for the purpose of resistances and weaknesses."
+          },
+          "taxing": {
+            "label": "Taxing",
+            "description": "A taxing ability demands great effort, but often allows you to make mighty attacks, or make several attacks smoothly. A taxing action counts as two attacks when calculating your multiple attack penalty unless it includes more attacks, but you only increase your multiple attack penalty after the action ends. If a taxing action includes one or more other taxing actions, you only increase your multiple attack penalty after the entire action ends."
+          }
+        },
+        "weaponTraits": {
+          "capacity": {
+            "label": "Capacity",
+            "description": "This weapon has multiple barrels or other mechanisms that allow it to fire several times before reloading. The capacity trait always includes a value. You can fire the weapon a number of times equal to this value before needing to reload. When you Interact to reload a capacity weapon, you reload all of its barrels or mechanisms, allowing you to fire it multiple times without reloading once more."
           },
           "kickback": {
             "label": "Kickback",
@@ -37,18 +47,7 @@
           "precise": {
             "label": "Precise",
             "description": "This weapon is particularly well-suited for making aimed attacks, though its recoil often limits its ability to perform quick follow-ups. You can use Aimed Shot with the weapon as a single action, and can use Aimed Shot whenever you would make a ranged Strike with the weapon."
-          },
-          "salvo": {
-            "label": "Salvo",
-            "description": "A salvo ability involves multiple attacks made against a single target in quick succession. When using a salvo ability, combine the damage of every hit against the same target for the purpose of resistances and weaknesses."
-          },
-          "taxing": {
-            "label": "Taxing",
-            "description": "A taxing ability demands great effort, but often allows you to make mighty attacks, or make several attacks smoothly. A taxing action counts as two attacks when calculating your multiple attack penalty unless it includes more attacks, but you only increase your multiple attack penalty after the action ends. If a taxing action includes one or more other taxing actions, you only increase your multiple attack penalty after the entire action ends."
           }
-        },
-        "spellTraits": {
-          "": ""
         }
       }
     }
