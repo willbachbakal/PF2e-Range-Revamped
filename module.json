@@ -55,6 +55,10 @@
           "repeating": {
             "label": "Repeating",
             "description": "A repeating weapon is a type of ranged weapon with a shorter reload time. These weapons can't be loaded with individual bolts or bullets like other crossbows and firearms; instead, they require a magazine of specialized ammunition to be loaded into a special slot. Once that magazine is in place, the ammunition is automatically loaded each time the weapon is cocked to fire, reducing its reload to the value in its reload entry (typically 0). A repeating weapon is always assumed to have enough ammunition for a fight. While the weapon still uses ammunition and may have a reload value, loading a new magazine does not require any Interact actions and is performed while Striking with the weapon."
+          },
+          "taxing": {
+            "label": "Taxing",
+            "description": "A taxing ability demands great effort, but often allows you to make mighty attacks, or make several attacks smoothly. A taxing action counts as two attacks when calculating your multiple attack penalty unless it includes more attacks, but you only increase your multiple attack penalty after the action ends. If a taxing action includes one or more other taxing actions, you only increase your multiple attack penalty after the entire action ends."
           }
         }
       }
